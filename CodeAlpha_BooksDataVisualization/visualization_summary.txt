@@ -1,0 +1,32 @@
+CODEALPHA BOOKS DATA VISUALIZATION SUMMARY
+==========================================
+
+Total Books Visualized: 100
+
+Average Book Price: £34.56
+
+Highest-Priced Book:
+The Death of Humanity: and the Case for Life
+Price: £58.11
+
+Lowest-Priced Book:
+Patience
+Price: £10.16
+
+Most Common Rating: 1 Stars
+
+Price and Rating Correlation: -0.122
+
+Charts Created:
+1. Rating Distribution
+2. Price Distribution
+3. Average Price by Rating
+4. Top 10 Most Expensive Books
+5. Books by Price Range
+6. Price vs Rating Relationship
+
+Conclusion:
+The visualizations clearly present the distribution of book
+ratings and prices. They also help identify expensive books,
+common ratings, price ranges and the relationship between
+book prices and customer ratings.
